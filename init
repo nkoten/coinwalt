@@ -1,0 +1,16 @@
+
+Atue como um desenvolvedor Full-Stack sênior especializado em Fintech.
+Objetivo: Criar um Web App protótipo funcional para apresentação de MVP a investidores. O app deve ser inspirado na interface moderna da Coinbase (Coinbase Design System 2025).
+Requisitos Visuais e de UI:
+Estilo: Dark Mode por padrão, com acentos em azul (#0052FF) e branco. Use fontes limpas (Sans-serif) e bordas levemente arredondadas nos cards.
+Home: Dashboard principal mostrando o "Saldo Total" em destaque.
+Navegação: Menu inferior com ícones para "Início", "Ativos", "Transações" e "Perfil".
+Dados Fictícios Específicos (Hardcoded):
+Saldo Principal: Exibir em destaque BTC 0.00000002 (equivalente a R$ 0,12 centavos).
+Histórico de Transações: Criar uma lista de transações simuladas com os seguintes critérios:
+Recebimentos (Entradas): Várias entradas entre 28 de outubro de 2025 e 12 de dezembro de 2025, que somadas resultem exatamente em R$ 2.645,00 em Bitcoin.
+Saques (Saídas): Lista de retiradas variadas, iniciando em 16 de novembro de 2025, com o primeiro saque no valor de R$ 1.400,00.
+Gráfico: Incluir um gráfico de linha (estilo candlestick ou área) que reflita essa movimentação de saldo no período citado.
+Funcionalidade: O app deve ser interativo. Ao clicar em uma transação, deve abrir um modal com os detalhes (ID da transação, data, valor e status "Confirmado").
+Stack Tecnológica: Use React, Tailwind CSS e Lucide Icons. Garanta que o layout seja responsivo para simular um app de celular.
+
